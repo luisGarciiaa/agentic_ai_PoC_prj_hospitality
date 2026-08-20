@@ -154,6 +154,17 @@ This component provides a PostgreSQL database for hotel bookings, along with a d
 
 ## 🔧 Setup & Configuration
 
+### Local `.env` setup (safe defaults)
+
+Create local `.env` files from the committed templates:
+
+```bash
+cp bookings-db/.env.example bookings-db/.env
+cp prj-docker-compose/.env.example prj-docker-compose/.env
+```
+
+Then set real secret values only in your local environment/runtime (or GitHub Actions secrets for CI). Do not commit real credentials.
+
 ### 🔑 API Key Configuration
 
 > **IMPORTANT**: Set the AI Agentic API key (or other credentials) as an environment variable. **Never** include it in `.env` files or commit it to version control for security reasons.
@@ -396,4 +407,3 @@ To get the most out of this project and workshop, familiarity with the following
 | **Google Gemini API Key** | Powers the LangChain AI agents | [Google AI Studio](https://makersuite.google.com/app/apikey) |
 
 > ⚠️ **Note**: A Google Gemini API key with available credits is required to run the AI agents. The workshop exercises will make API calls that consume credits.
-
