@@ -46,7 +46,11 @@ unittest-reports/
 
 # Virtual environments
 .env
+.env.*
 **/.env
+**/.env.*
+!.env.example
+!**/.env.example
 .venv/
 venv/
 ENV/
@@ -54,6 +58,32 @@ env/
 env.bak/
 venv.bak/
 .python-version
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ecdsa
+id_ed25519
+id_dsa
+.pypirc
+.npmrc
+.netrc
+**/.pypirc
+**/.npmrc
+**/.netrc
+credentials.json
+creds.json
+service-account.json
+serviceAccount.json
+*service-account*.json
+*serviceAccount*.json
+firebase-adminsdk*.json
+gcp-key*.json
 
 # JetBrains / PyCharm
 .idea/
